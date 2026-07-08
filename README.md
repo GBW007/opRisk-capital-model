@@ -285,7 +285,7 @@ operational-risk-capital-model/
 
 ### 1. Clone and install
 ```bash
-git clone https://github.com/GBW007/operational-risk-capital-model.git
+git clone https://github.com/GBW007/opRisk-capital-model.git
 cd operational-risk-capital-model
 pip install -r requirements.txt
 ```
